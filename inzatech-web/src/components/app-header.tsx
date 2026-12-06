@@ -65,6 +65,7 @@ export const navigation: NavItem[] = [
     children: [
       { label: "Inzaghi's Blog", href: "/blog/inzaghis-blog" },
       { label: "Inzaghi's Media", href: "/blog/inzaghis-media" },
+      { label: "Browse all Medias →", href: "/blog", isAction: true },
     ],
   },
   { href: "/services", label: "Services" },
@@ -74,7 +75,9 @@ export function AppHeader() {
   const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
-  const [expandedMobileMenus, setExpandedMobileMenus] = useState<Record<string, boolean>>({});
+  const [expandedMobileMenus, setExpandedMobileMenus] = useState<
+    Record<string, boolean>
+  >({});
   const navRef = useRef<HTMLDivElement>(null);
 
   // Close dropdown on click outside
@@ -132,7 +135,9 @@ export function AppHeader() {
             className="hidden items-center gap-1 lg:flex"
           >
             {navigation.map((item) => {
-              const hasDropdown = Boolean(item.children && item.children.length > 0);
+              const hasDropdown = Boolean(
+                item.children && item.children.length > 0,
+              );
               const isDropdownOpen = activeDropdown === item.label;
               const isActive = isCurrentActive(item);
 
@@ -157,9 +162,11 @@ export function AppHeader() {
                   <button
                     type="button"
                     onClick={() =>
-                      setActiveDropdown((cur) => (cur === item.label ? null : item.label))
+                      setActiveDropdown((cur) =>
+                        cur === item.label ? null : item.label,
+                      )
                     }
-                    className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-sm font-medium transition-all ${
+                    className={`inline-flex items-center gap-1.5 rounded-lg px-3.5 py-1.5 text-sm font-medium transition-all ${
                       isActive || isDropdownOpen
                         ? "bg-primary/10 text-primary font-semibold"
                         : "text-muted-foreground hover:bg-muted hover:text-foreground"
@@ -189,7 +196,10 @@ export function AppHeader() {
 
                           if (sub.isAction) {
                             return (
-                              <div key={idx} className="mt-1 pt-1 border-t border-border">
+                              <div
+                                key={idx}
+                                className="mt-1 pt-1 border-t border-border"
+                              >
                                 <Link
                                   href={sub.href}
                                   role="menuitem"
@@ -252,7 +262,9 @@ export function AppHeader() {
         >
           <div className="flex flex-col gap-1.5">
             {navigation.map((item) => {
-              const hasDropdown = Boolean(item.children && item.children.length > 0);
+              const hasDropdown = Boolean(
+                item.children && item.children.length > 0,
+              );
               const isExpanded = Boolean(expandedMobileMenus[item.label]);
               const isActive = isCurrentActive(item);
 
@@ -304,7 +316,10 @@ export function AppHeader() {
 
                         if (sub.isAction) {
                           return (
-                            <div key={idx} className="mt-1 pt-1 border-t border-border">
+                            <div
+                              key={idx}
+                              className="mt-1 pt-1 border-t border-border"
+                            >
                               <Link
                                 href={sub.href}
                                 onClick={() => setMobileMenuOpen(false)}
