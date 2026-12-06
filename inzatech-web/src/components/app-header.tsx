@@ -146,7 +146,7 @@ export function AppHeader() {
                   <Link
                     key={item.label}
                     href={item.href}
-                    className={`rounded-full px-3.5 py-1.5 text-sm font-medium transition-all ${
+                    className={`rounded-lg px-3.5 py-1.5 text-sm font-medium transition-all ${
                       isActive
                         ? "bg-primary/10 text-primary font-semibold"
                         : "text-muted-foreground hover:bg-muted hover:text-foreground"
