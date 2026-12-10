@@ -20,9 +20,16 @@ InzaTech Poshaf is the Next Web Platform that provides various services such as 
 
 This project is licensed under the terms of the MIT license.
 
-## COMING SOON!
+## Development
 
-InzaTech Web App will be available publicly on hosted domain soon, and will be available at the latest on the Late 2026.
+Install dependencies and start the local Next.js server from the repository root:
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000). Application routes live in `src/app/` and static assets live in `public/`.
 
 ## Another Links
 
