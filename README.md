@@ -31,6 +31,25 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000). Application routes live in `src/app/` and static assets live in `public/`.
 
+## Cloudflare Workers
+
+Preview the production build in the Cloudflare Workers runtime:
+
+```bash
+npm run preview
+```
+
+Log in to Cloudflare once with `npx wrangler login`, then build and deploy:
+
+```bash
+npm run deploy
+```
+
+The OpenNext adapter configuration is in `wrangler.jsonc`. Cloudflare bindings
+for caching (such as R2) are not configured; add them only if the app needs
+runtime incremental or data caching. OpenNext warns that Windows support is
+limited and recommends running builds from WSL for the most reliable results.
+
 ## Another Links
 
 Website Links :
