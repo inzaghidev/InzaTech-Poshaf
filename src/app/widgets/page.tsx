@@ -1,6 +1,12 @@
 import { PanelsTopLeft } from "lucide-react";
+import type { Metadata } from "next";
 import { DirectoryPage } from "@/components/directory-page";
 import { widgets } from "@/lib/catalog";
+
+export const metadata: Metadata = {
+  title: "Widgets",
+};
+
 export default function WidgetsPage() {
   return (
     <DirectoryPage

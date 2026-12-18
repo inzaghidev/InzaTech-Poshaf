@@ -117,6 +117,7 @@ function AppHeaderContent({ pathname }: { pathname: string }) {
         <div className="flex items-center gap-8">
           <Link
             href="/"
+            title="InzaTech"
             className="flex items-center gap-2 font-bold tracking-tight text-foreground"
             onClick={() => {
               setActiveDropdown(null);

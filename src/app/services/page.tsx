@@ -1,5 +1,11 @@
 import { ArrowRight, Blocks, Code2, Lightbulb, Workflow } from "lucide-react";
+import type { Metadata } from "next";
 import { AppShell } from "@/components/app-shell";
+
+export const metadata: Metadata = {
+  title: "Services",
+};
+
 const services = [
   {
     title: "Product foundations",

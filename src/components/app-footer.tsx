@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { GitHubBtn } from "@/components/github-btn";
 import {
   FaGithub,
   FaLinkedin,
@@ -14,13 +13,37 @@ import type { IconType } from "react-icons";
 
 const socialIcons: Array<{ name: string; href: string; icon: IconType }> = [
   { name: "GitHub", href: "https://github.com/inzaghidev", icon: FaGithub },
-  { name: "LinkedIn", href: "https://linkedin.com/in/inzaghi-posuma-al-kahfi-b2613528b", icon: FaLinkedin },
-  { name: "YouTube", href: "https://www.youtube.com/@enzavlogpost", icon: FaYoutube },
-  { name: "Threads", href: "https://www.threads.com/@enzapost", icon: FaThreads },
-  { name: "Instagram", href: "https://www.instagram.com/enzapost", icon: FaInstagram },
-  { name: "TikTok", href: "https://www.tiktok.com/@enzapostmedia", icon: FaTiktok },
+  {
+    name: "LinkedIn",
+    href: "https://linkedin.com/in/inzaghi-posuma-al-kahfi-b2613528b",
+    icon: FaLinkedin,
+  },
+  {
+    name: "YouTube",
+    href: "https://www.youtube.com/@enzavlogpost",
+    icon: FaYoutube,
+  },
+  {
+    name: "Threads",
+    href: "https://www.threads.com/@enzapost",
+    icon: FaThreads,
+  },
+  {
+    name: "Instagram",
+    href: "https://www.instagram.com/enzapost",
+    icon: FaInstagram,
+  },
+  {
+    name: "TikTok",
+    href: "https://www.tiktok.com/@enzapostmedia",
+    icon: FaTiktok,
+  },
   { name: "X/Twitter", href: "https://x.com/InzaTechMedia", icon: FaXTwitter },
-  { name: "Spotify", href: "https://open.spotify.com/user/31h7fde74y7or2zf4unyyerbopf4", icon: FaSpotify },
+  {
+    name: "Spotify",
+    href: "https://open.spotify.com/user/31h7fde74y7or2zf4unyyerbopf4",
+    icon: FaSpotify,
+  },
 ];
 
 export interface FooterLink {
@@ -101,10 +124,26 @@ export const footerColumns: FooterColumn[] = [
   {
     title: "Other Links",
     links: [
-      { label: "Old Inzaghi's Sites (Google Sites)", href: "https://sites.google.com/view/inzaghis-sites", target: "_blank" },
-      { label: "Inzaghi's Sites (InfinityFree)", href: "https://inzaghi.wuaze.com", target: "_blank" },
-      { label: "Inzaghi's Blog Aggregator", href: "https://inzaghis-blog-aggregator.vercel.app", target: "_blank" },
-      { label: "Linktree", href: "https://linktr.ee/inzaghigroup", target: "_blank" },
+      {
+        label: "Old Inzaghi's Sites (Google Sites)",
+        href: "https://sites.google.com/view/inzaghis-sites",
+        target: "_blank",
+      },
+      {
+        label: "Inzaghi's Sites (InfinityFree)",
+        href: "https://inzaghi.wuaze.com",
+        target: "_blank",
+      },
+      {
+        label: "Inzaghi's Blog Aggregator",
+        href: "https://inzaghis-blog-aggregator.vercel.app",
+        target: "_blank",
+      },
+      {
+        label: "Linktree",
+        href: "https://linktr.ee/inzaghigroup",
+        target: "_blank",
+      },
     ],
   },
 ];
@@ -188,17 +227,18 @@ export function AppFooter() {
           <p>© 2026 InzaTech. All rights reserved.</p>
           <p>Powered by Next.js • React • Tailwind CSS</p>
           <p>Made with ❤️ in Indonesia</p>
-          <GitHubBtn
+          <a
             href="https://github.com/inzaghidev/InzaTech-Poshaf"
-            data-color-scheme="no-preference: light; light: light; dark: dark;"
-            data-size="large"
+            target="_blank"
+            rel="noopener noreferrer"
             aria-label="Look at @inzaghidev"
+            className="inline-flex h-9 items-center gap-2 rounded-md bg-foreground px-3 text-xs font-semibold text-background transition-opacity hover:opacity-80"
           >
+            <FaGithub className="size-4" aria-hidden="true" />
             Look at @inzaghidev
-          </GitHubBtn>
+          </a>
         </div>
       </div>
     </footer>
   );
 }
-
