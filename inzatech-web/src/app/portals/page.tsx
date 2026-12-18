@@ -1,6 +1,12 @@
 import { LibraryBig } from "lucide-react";
+import type { Metadata } from "next";
 import { DirectoryPage } from "@/components/directory-page";
 import { portals } from "@/lib/catalog";
+
+export const metadata: Metadata = {
+  title: "Portals",
+};
+
 export default function PortalsPage() {
   return (
     <DirectoryPage

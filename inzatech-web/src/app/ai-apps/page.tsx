@@ -1,6 +1,12 @@
 import { Bot } from "lucide-react";
+import type { Metadata } from "next";
 import { DirectoryPage } from "@/components/directory-page";
 import { aiApps } from "@/lib/catalog";
+
+export const metadata: Metadata = {
+  title: "AI Apps",
+};
+
 export default function AiAppsPage() {
   return (
     <DirectoryPage

@@ -1,7 +1,13 @@
 import Link from "next/link";
 import { ArrowRight, Wrench } from "lucide-react";
+import type { Metadata } from "next";
 import { AppShell } from "@/components/app-shell";
 import { toolGroups } from "@/lib/catalog";
+
+export const metadata: Metadata = {
+  title: "Explore Apps",
+};
+
 const slug = (value: string) =>
   value
     .toLowerCase()

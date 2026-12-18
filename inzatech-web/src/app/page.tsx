@@ -9,7 +9,12 @@ import {
   Sparkles,
   Wrench,
 } from "lucide-react";
+import type { Metadata } from "next";
 import { AppShell } from "@/components/app-shell";
+
+export const metadata: Metadata = {
+  title: "Home - InzaTech Poshaf | The All-in-One AI Utility Platform",
+};
 
 const areas = [
   {

@@ -1,7 +1,19 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { AppShell } from "@/components/app-shell";
 import { MockAiWorkspace } from "@/components/mock-ai-workspace";
 import { aiApps } from "@/lib/catalog";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const item = aiApps.find((entry) => entry.slug === slug);
+  return { title: item?.title ?? "AI App" };
+}
+
 export default async function AiAppDetail({
   params,
 }: {

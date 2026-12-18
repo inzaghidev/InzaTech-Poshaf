@@ -1,6 +1,12 @@
 import { Newspaper } from "lucide-react";
+import type { Metadata } from "next";
 import { DirectoryPage } from "@/components/directory-page";
 import { articles } from "@/lib/catalog";
+
+export const metadata: Metadata = {
+  title: "Blog and Media",
+};
+
 export default function BlogPage() {
   return (
     <DirectoryPage

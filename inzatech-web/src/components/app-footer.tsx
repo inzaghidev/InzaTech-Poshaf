@@ -14,13 +14,37 @@ import type { IconType } from "react-icons";
 
 const socialIcons: Array<{ name: string; href: string; icon: IconType }> = [
   { name: "GitHub", href: "https://github.com/inzaghidev", icon: FaGithub },
-  { name: "LinkedIn", href: "https://linkedin.com/in/inzaghi-posuma-al-kahfi-b2613528b", icon: FaLinkedin },
-  { name: "YouTube", href: "https://www.youtube.com/@enzavlogpost", icon: FaYoutube },
-  { name: "Threads", href: "https://www.threads.com/@enzapost", icon: FaThreads },
-  { name: "Instagram", href: "https://www.instagram.com/enzapost", icon: FaInstagram },
-  { name: "TikTok", href: "https://www.tiktok.com/@enzapostmedia", icon: FaTiktok },
+  {
+    name: "LinkedIn",
+    href: "https://linkedin.com/in/inzaghi-posuma-al-kahfi-b2613528b",
+    icon: FaLinkedin,
+  },
+  {
+    name: "YouTube",
+    href: "https://www.youtube.com/@enzavlogpost",
+    icon: FaYoutube,
+  },
+  {
+    name: "Threads",
+    href: "https://www.threads.com/@enzapost",
+    icon: FaThreads,
+  },
+  {
+    name: "Instagram",
+    href: "https://www.instagram.com/enzapost",
+    icon: FaInstagram,
+  },
+  {
+    name: "TikTok",
+    href: "https://www.tiktok.com/@enzapostmedia",
+    icon: FaTiktok,
+  },
   { name: "X/Twitter", href: "https://x.com/InzaTechMedia", icon: FaXTwitter },
-  { name: "Spotify", href: "https://open.spotify.com/user/31h7fde74y7or2zf4unyyerbopf4", icon: FaSpotify },
+  {
+    name: "Spotify",
+    href: "https://open.spotify.com/user/31h7fde74y7or2zf4unyyerbopf4",
+    icon: FaSpotify,
+  },
 ];
 
 export interface FooterLink {
@@ -101,10 +125,26 @@ export const footerColumns: FooterColumn[] = [
   {
     title: "Other Links",
     links: [
-      { label: "Old Inzaghi's Sites (Google Sites)", href: "https://sites.google.com/view/inzaghis-sites", target: "_blank" },
-      { label: "Inzaghi's Sites (InfinityFree)", href: "https://inzaghi.wuaze.com", target: "_blank" },
-      { label: "Inzaghi's Blog Aggregator", href: "https://inzaghis-blog-aggregator.vercel.app", target: "_blank" },
-      { label: "Linktree", href: "https://linktr.ee/inzaghigroup", target: "_blank" },
+      {
+        label: "Old Inzaghi's Sites (Google Sites)",
+        href: "https://sites.google.com/view/inzaghis-sites",
+        target: "_blank",
+      },
+      {
+        label: "Inzaghi's Sites (InfinityFree)",
+        href: "https://inzaghi.wuaze.com",
+        target: "_blank",
+      },
+      {
+        label: "Inzaghi's Blog Aggregator",
+        href: "https://inzaghis-blog-aggregator.vercel.app",
+        target: "_blank",
+      },
+      {
+        label: "Linktree",
+        href: "https://linktr.ee/inzaghigroup",
+        target: "_blank",
+      },
     ],
   },
 ];
@@ -201,4 +241,3 @@ export function AppFooter() {
     </footer>
   );
 }
-

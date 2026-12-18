@@ -73,6 +73,10 @@ export const navigation: NavItem[] = [
 
 export function AppHeader() {
   const pathname = usePathname();
+  return <AppHeaderContent key={pathname} pathname={pathname} />;
+}
+
+function AppHeaderContent({ pathname }: { pathname: string }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [expandedMobileMenus, setExpandedMobileMenus] = useState<
@@ -92,12 +96,6 @@ export function AppHeader() {
       document.removeEventListener("mousedown", handleClickOutside);
     };
   }, []);
-
-  // Close on route change
-  useEffect(() => {
-    setActiveDropdown(null);
-    setMobileMenuOpen(false);
-  }, [pathname]);
 
   const toggleMobileSubmenu = (label: string) => {
     setExpandedMobileMenus((prev) => ({

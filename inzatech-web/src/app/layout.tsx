@@ -14,8 +14,8 @@ const mono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "InzaTech | The All-in-One AI Utility Platform",
-    template: "%s | InzaTech",
+    default: "InzaTech Poshaf | The All-in-One AI Utility Platform",
+    template: "%s - InzaTech Poshaf",
   },
   description:
     "A practical ecosystem of tools, widgets, portals, AI apps, and technical resources.",
