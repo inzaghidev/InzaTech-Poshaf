@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GitHubBtn } from "@/components/github-btn";
 import {
   FaGithub,
   FaLinkedin,
@@ -227,16 +228,15 @@ export function AppFooter() {
           <p>© 2026 InzaTech. All rights reserved.</p>
           <p>Powered by Next.js • React • Tailwind CSS</p>
           <p>Made with ❤️ in Indonesia</p>
-          <a
+          <GitHubBtn
             href="https://github.com/inzaghidev/InzaTech-Poshaf"
-            target="_blank"
-            rel="noopener noreferrer"
+            data-color-scheme="no-preference: light; light: light; dark: dark;"
+            data-size="large"
             aria-label="Look at @inzaghidev"
-            className="inline-flex h-9 items-center gap-2 rounded-md bg-foreground px-3 text-xs font-semibold text-background transition-opacity hover:opacity-80"
           >
             <FaGithub className="size-4" aria-hidden="true" />
             Look at @inzaghidev
-          </a>
+          </GitHubBtn>
         </div>
       </div>
     </footer>
