@@ -104,15 +104,17 @@ function AppHeaderContent({ pathname }: { pathname: string }) {
     }));
   };
 
-  const isCurrentActive = (item: NavItem) => {
-    if (item.href === "/") {
-      return pathname === "/";
-    }
-    return pathname.startsWith(item.href);
-  };
+  const isPathActive = (href: string) =>
+    href === "/"
+      ? pathname === "/"
+      : pathname === href || pathname.startsWith(`${href}/`);
+
+  const isCurrentActive = (item: NavItem) =>
+    isPathActive(item.href) ||
+    Boolean(item.children?.some((child) => isPathActive(child.href)));
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80">
+    <header className="sticky top-0 z-50 border-b border-border bg-background">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 sm:px-6 lg:px-8">
         <div className="flex items-center gap-8">
           <Link
@@ -191,7 +193,7 @@ function AppHeaderContent({ pathname }: { pathname: string }) {
                     >
                       <div className="flex flex-col gap-0.5">
                         {item.children?.map((sub, idx) => {
-                          const isSubActive = pathname === sub.href;
+                          const isSubActive = isPathActive(sub.href);
 
                           if (sub.isAction) {
                             return (
@@ -311,7 +313,7 @@ function AppHeaderContent({ pathname }: { pathname: string }) {
                   {isExpanded && (
                     <div className="mt-1 mb-2 rounded-lg border border-border bg-muted/40 p-2 flex flex-col gap-1">
                       {item.children?.map((sub, idx) => {
-                        const isSubActive = pathname === sub.href;
+                        const isSubActive = isPathActive(sub.href);
 
                         if (sub.isAction) {
                           return (
