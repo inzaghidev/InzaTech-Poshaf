@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { ToolCategoryPage } from "@/components/directory-page";
+import { buildMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Generators",
+export const metadata: Metadata = buildMetadata({
+  title: "Generators & Utilities",
   description:
-    "Browse file, generator, utility, and tester tools.",
-};
+    "Browse file converters, generators, everyday utilities, and tester tools on InzaTech.",
+  path: "/generators",
+});
 
 export default function GeneratorsPage() {
   return (

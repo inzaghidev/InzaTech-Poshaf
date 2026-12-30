@@ -1,10 +1,14 @@
 import { ArrowRight, Blocks, Code2, Lightbulb, Workflow } from "lucide-react";
 import type { Metadata } from "next";
 import { AppShell } from "@/components/app-shell";
+import { buildMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Services",
-};
+  description:
+    "InzaTech technical services covering product foundations, software engineering, AI solution design, and technical consulting.",
+  path: "/services",
+});
 
 const services = [
   {

@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { ToolCategoryPage } from "@/components/directory-page";
+import { buildMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Converters",
   description:
-    "Browse common, engineering, electricity, fluid, and heat converters.",
-};
+    "Browse common, engineering, electricity, fluid, and heat converters on InzaTech.",
+  path: "/converters",
+});
 
 export default function ConvertersPage() {
   return (

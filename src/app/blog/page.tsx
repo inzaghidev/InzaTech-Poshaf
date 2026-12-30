@@ -2,10 +2,14 @@ import { Newspaper } from "lucide-react";
 import type { Metadata } from "next";
 import { DirectoryPage } from "@/components/directory-page";
 import { articles } from "@/lib/catalog";
+import { buildMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Blog and Media",
-};
+export const metadata: Metadata = buildMetadata({
+  title: "Blog & Media",
+  description:
+    "Read technical articles, engineering updates, and curated media from Inzaghi's Blog Aggregator on InzaTech.",
+  path: "/blog",
+});
 
 export default function BlogPage() {
   return (

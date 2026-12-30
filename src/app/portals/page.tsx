@@ -2,10 +2,14 @@ import { LibraryBig } from "lucide-react";
 import type { Metadata } from "next";
 import { DirectoryPage } from "@/components/directory-page";
 import { portals } from "@/lib/catalog";
+import { buildMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Portals",
-};
+  description:
+    "Discover InzaTech portals for technology tutorials, IT project lists, language learning, education, careers, and community resources.",
+  path: "/portals",
+});
 
 export default function PortalsPage() {
   return (

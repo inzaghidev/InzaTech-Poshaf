@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { ToolCategoryPage } from "@/components/directory-page";
+import { buildMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Calculators",
   description:
-    "Browse practical, mathematical, statistical, geometry, health, and finance calculators.",
-};
+    "Browse practical, mathematical, statistical, geometry, health, and finance calculators on InzaTech.",
+  path: "/calculators",
+});
 
 export default function CalculatorsPage() {
   return (

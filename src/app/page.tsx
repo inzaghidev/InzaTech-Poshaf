@@ -11,10 +11,14 @@ import {
 } from "lucide-react";
 import type { Metadata } from "next";
 import { AppShell } from "@/components/app-shell";
+import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, buildMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Home - InzaTech Poshaf | The All-in-One AI Utility Platform",
-};
+export const metadata: Metadata = buildMetadata({
+  title: DEFAULT_TITLE,
+  description: DEFAULT_DESCRIPTION,
+  path: "/",
+  absoluteTitle: true,
+});
 
 const areas = [
   {

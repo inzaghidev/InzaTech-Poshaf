@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { ToolCategoryPage } from "@/components/directory-page";
+import { buildMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Formatters",
   description:
-    "Browse text, code, beautifier, and minifier tools.",
-};
+    "Browse text formatters, code formatters, beautifiers, and minifier tools on InzaTech.",
+  path: "/formatters",
+});
 
 export default function FormattersPage() {
   return (

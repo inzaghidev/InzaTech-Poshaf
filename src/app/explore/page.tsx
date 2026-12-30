@@ -2,11 +2,22 @@ import Link from "next/link";
 import { ArrowRight, Wrench } from "lucide-react";
 import type { Metadata } from "next";
 import { AppShell } from "@/components/app-shell";
+import { JsonLd } from "@/components/json-ld";
 import { toolGroups } from "@/lib/catalog";
+import {
+  buildBreadcrumbSchema,
+  buildCollectionPageSchema,
+  buildMetadata,
+} from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Explore Apps",
-};
+const exploreDescription =
+  "Explore InzaTech online tools including converters, calculators, formatters, generators, file utilities, and testing tools.";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Explore Tools",
+  description: exploreDescription,
+  path: "/explore",
+});
 
 const slug = (value: string) =>
   value
@@ -16,6 +27,19 @@ const slug = (value: string) =>
 export default function ExplorePage() {
   return (
     <AppShell>
+      <JsonLd
+        data={[
+          buildCollectionPageSchema({
+            name: "Explore Tools",
+            description: exploreDescription,
+            path: "/explore",
+          }),
+          buildBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Explore Tools", path: "/explore" },
+          ]),
+        ]}
+      />
       <section className="border-b border-border bg-muted">
         <div className="mx-auto max-w-7xl px-5 py-14 sm:px-6 lg:px-8 lg:py-18">
           <p className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-primary">
