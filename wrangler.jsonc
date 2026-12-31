@@ -6,12 +6,15 @@
   "compatibility_flags": ["nodejs_compat"],
   "assets": {
     "directory": ".open-next/assets",
-    "binding": "ASSETS"
+    "binding": "ASSETS",
   },
   "services": [
     {
       "binding": "WORKER_SELF_REFERENCE",
-      "service": "inzatech"
-    }
-  ]
+      "service": "inzatech",
+    },
+  ],
+  "vars": {
+    "GOOGLE_SITE_VERIFICATION": "wBczdU-EmOyi7MODx7Cni5TvLqi5Zb4apITg9F5tteo",
+  },
 }
