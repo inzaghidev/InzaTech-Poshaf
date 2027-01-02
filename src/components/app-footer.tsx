@@ -225,7 +225,7 @@ export function AppFooter() {
 
         {/* Copyright & GitHub */}
         <div className="flex flex-col gap-3 pt-6 border-t border-border text-sm text-muted-foreground sm:flex-row sm:flex-wrap sm:justify-between">
-          <p>© 2026 InzaTech. All rights reserved.</p>
+          <p>© 2027 InzaTech Poshaf. All rights reserved.</p>
           <p>Powered by Next.js • React • Tailwind CSS</p>
           <p>Made with ❤️ in Indonesia</p>
           <GitHubBtn
